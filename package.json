@@ -1,0 +1,13 @@
+{
+  "name": "mre-arktype-union-array-json",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "write": "node src/write.mjs",
+    "read": "node src/read.mjs",
+    "repro": "node src/write.mjs && node src/read.mjs"
+  },
+  "dependencies": {
+    "arktype": "2.2.10"
+  }
+}
